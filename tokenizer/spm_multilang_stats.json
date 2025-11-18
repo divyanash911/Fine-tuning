@@ -1,0 +1,7 @@
+{
+    "total_characters": 9295501990,
+    "total_tokens": 1990985542,
+    "compression_ratio": 4.668794320154837,
+    "vocab_size": 262144,
+    "tokenizer_model": "/scratch/hemang.jain/lma/mp-1/mini-project-slm-AryaTopale/tokenizer/spm_multilang.model"
+}
